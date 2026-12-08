@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">ChurnGuard AI</title>
+  <desc id="description">Customer churn prediction project banner</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#background)"/>
+  <circle cx="1040" cy="70" r="150" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="1100" cy="245" r="105" fill="#a78bfa" opacity="0.10"/>
+  <g fill="none" stroke="#93c5fd" stroke-width="3" opacity="0.28">
+    <path d="M70 220 C190 150, 280 250, 390 180 S570 120, 680 190 S850 230, 950 145"/>
+    <circle cx="70" cy="220" r="7" fill="#22d3ee" stroke="none"/>
+    <circle cx="390" cy="180" r="7" fill="#22d3ee" stroke="none"/>
+    <circle cx="680" cy="190" r="7" fill="#22d3ee" stroke="none"/>
+    <circle cx="950" cy="145" r="7" fill="#a78bfa" stroke="none"/>
+  </g>
+  <rect x="70" y="67" width="12" height="166" rx="6" fill="url(#accent)"/>
+  <text x="120" y="137" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700">ChurnGuard AI</text>
+  <text x="124" y="190" fill="#bfdbfe" font-family="Arial, Helvetica, sans-serif" font-size="28">Customer Churn Prediction</text>
+  <text x="124" y="225" fill="#c4b5fd" font-family="Arial, Helvetica, sans-serif" font-size="20">FastAPI • Scikit-learn • React • Machine Learning</text>
+</svg>
