@@ -1,28 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
-  <title id="title">ChurnGuard AI</title>
-  <desc id="description">Customer churn prediction project banner</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">AI Customer Churn Predictor</title>
+  <desc id="desc">A dark, futuristic churn analytics dashboard with an AI emblem, churn-rate line chart, churn donut chart, and segment bar chart.</desc>
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0f172a"/>
-      <stop offset="1" stop-color="#1d4ed8"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="1" stop-color="#a78bfa"/>
-    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06141b"/><stop offset="1" stop-color="#092b37"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#08232d"/><stop offset="1" stop-color="#061921"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#55e7ff"/><stop offset="1" stop-color="#078bb5"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-  <rect width="1200" height="300" rx="24" fill="url(#background)"/>
-  <circle cx="1040" cy="70" r="150" fill="#38bdf8" opacity="0.08"/>
-  <circle cx="1100" cy="245" r="105" fill="#a78bfa" opacity="0.10"/>
-  <g fill="none" stroke="#93c5fd" stroke-width="3" opacity="0.28">
-    <path d="M70 220 C190 150, 280 250, 390 180 S570 120, 680 190 S850 230, 950 145"/>
-    <circle cx="70" cy="220" r="7" fill="#22d3ee" stroke="none"/>
-    <circle cx="390" cy="180" r="7" fill="#22d3ee" stroke="none"/>
-    <circle cx="680" cy="190" r="7" fill="#22d3ee" stroke="none"/>
-    <circle cx="950" cy="145" r="7" fill="#a78bfa" stroke="none"/>
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <circle cx="1100" cy="35" r="180" fill="#19b8d5" opacity=".06"/>
+  <rect x="22" y="18" width="1156" height="264" rx="16" fill="#061820" stroke="#087e9d" stroke-width="2" opacity=".97"/>
+  <text x="52" y="72" fill="#e8fbff" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="1">AI CUSTOMER CHURN</text>
+  <text x="52" y="114" fill="#e8fbff" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="1">PREDICTOR</text>
+  <g transform="translate(1004 70)" filter="url(#glow)">
+    <circle r="43" fill="#072a38" stroke="#18bfe8" stroke-width="2"/>
+    <circle r="34" fill="none" stroke="#27b8dc" stroke-width="1" stroke-dasharray="3 4"/>
+    <path d="M-24 0 0-25 24 0 0 25Z M-24 0H24 M0-25V25 M-17-17 17 17 M17-17-17 17" fill="none" stroke="#1c9ec4" stroke-width="1" opacity=".75"/>
+    <text x="0" y="14" text-anchor="middle" fill="#e7fbff" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">AI</text>
   </g>
-  <rect x="70" y="67" width="12" height="166" rx="6" fill="url(#accent)"/>
-  <text x="120" y="137" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700">ChurnGuard AI</text>
-  <text x="124" y="190" fill="#bfdbfe" font-family="Arial, Helvetica, sans-serif" font-size="28">Customer Churn Prediction</text>
-  <text x="124" y="225" fill="#c4b5fd" font-family="Arial, Helvetica, sans-serif" font-size="20">FastAPI • Scikit-learn • React • Machine Learning</text>
+  <rect x="48" y="137" width="424" height="119" rx="9" fill="url(#panel)" stroke="#12556a"/>
+  <text x="66" y="162" fill="#d5f7ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">CHURN RATE</text>
+  <g stroke="#174152" stroke-width="1" opacity=".8">
+    <path d="M68 184H448M68 205H448M68 226H448M68 247H448M110 176V248M154 176V248M198 176V248M242 176V248M286 176V248M330 176V248M374 176V248M418 176V248"/>
+  </g>
+  <path d="M70 239 112 233 150 226 190 219 229 207 270 201 308 190 347 184 387 168 428 158" fill="none" stroke="#ff927e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="489" y="137" width="195" height="119" rx="9" fill="url(#panel)" stroke="#12556a"/>
+  <circle cx="586" cy="193" r="35" fill="none" stroke="#35c5e1" stroke-width="19"/>
+  <path d="M586 158a35 35 0 0 0 0 70" fill="none" stroke="#fa8378" stroke-width="19"/>
+  <text x="586" y="248" text-anchor="middle" fill="#e5fbff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">CHURN</text>
+  <rect x="702" y="137" width="448" height="119" rx="9" fill="url(#panel)" stroke="#12556a"/>
+  <text x="722" y="162" fill="#d5f7ff" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700">CHURN BY SEGMENT</text>
+  <path d="M724 239H1128M724 216H1128M724 193H1128M724 170H1128" stroke="#174152" stroke-width="1"/>
+  <g fill="url(#cyan)"><rect x="746" y="222" width="24" height="17"/><rect x="786" y="214" width="24" height="25"/><rect x="826" y="205" width="24" height="34"/><rect x="866" y="190" width="24" height="49"/><rect x="906" y="197" width="24" height="42"/><rect x="946" y="178" width="24" height="61"/><rect x="986" y="164" width="24" height="75"/><rect x="1026" y="153" width="24" height="86"/></g>
+  <g opacity=".38" stroke="#1490ad" stroke-width="4"><path d="M53 270H432M505 270H673M717 270H1147"/><path d="M53 277H330M505 277H610M717 277H1010"/></g>
 </svg>
