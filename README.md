@@ -2,7 +2,7 @@
   <img src=["docs/banner-placeholder.svg](https://images.openai.com/static-rsc-4/ALiw4SKk3XUprOO3xHlHXmYt3j5XBUva8vDSnKkOuY4LfF0OrNTCQvV8g_IdamDArjv8Qzu_JddAQQk30_SX_oR0HtSDJapCpLHRzp88CuHKDY9TFpUEcjtBKB7KaZtM8Oi_o_bACAbA6saRs9r91nAtZVjm-LGU756F7sNjb1U-CjhEI4lYvvv3wmedq3Ei?purpose=fullsize)" alt="ChurnGuard AI project banner" width="100%" />
 </p>
 
-# ChurnGuard AI — Customer Churn Prediction
+# Customer Churn Prediction
 
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
